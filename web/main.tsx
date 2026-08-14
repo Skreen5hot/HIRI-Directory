@@ -1,0 +1,8 @@
+import { createRoot } from "react-dom/client";
+import DirectoryApp from "../app/directory-app";
+import "../app/globals.css";
+
+const root = document.getElementById("root");
+if (!root) throw new Error("The directory root element is missing.");
+
+createRoot(root).render(<DirectoryApp />);
